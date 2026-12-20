@@ -5,7 +5,8 @@
 <h1 align="center">LitePDF</h1>
 
 <p align="center">
-  <strong>纯离线 · 零权限 · 无广告 · 免登录</strong><br/>
+  <strong>No.9 Studio · 离线效率套件</strong><br/>
+  纯离线 · 零权限 · 无广告 · 免登录<br/>
   面向 HarmonyOS NEXT 手机、平板与鸿蒙电脑（2in1）的多端 PDF 工具箱
 </p>
 
